@@ -1,0 +1,15 @@
+class Solution:
+    def twoSum(self, nums: List[int], target: int) -> List[int]:
+
+        solution = []
+        
+        for i in range(len(nums)):
+        
+            value = target - nums[i]
+
+            for j in range(i + 1, len(nums)):
+
+                if nums[j] == value:
+                    return [i,j]
+
+        return []
